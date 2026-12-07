@@ -172,13 +172,12 @@ gr.close_all()
 
 ```
 ### OUTPUT:
-<img width="1482" height="732" alt="image" src="https://github.com/user-attachments/assets/7e586c26-be71-4248-9c12-8e9d7480d059" />
+<img width="1788" height="880" alt="image" src="https://github.com/user-attachments/assets/7337b30c-ae59-4d13-a3e0-2c30d64011d4" />
 <img width="1478" height="729" alt="image" src="https://github.com/user-attachments/assets/489e6a50-e785-4634-b787-43753c583104" />
 
 ### RESULT:
 Thus, a Chat with LLM application using the Falcon language model and Gradio Blocks framework was successfully developed and deployed, enabling interactive conversations with real-time response generation.
 
-<img width="1478" height="729" alt="image" src="https://github.com/user-attachments/assets/489e6a50-e785-4634-b787-43753c583104" />
 
 ### RESULT:
 Thus, a Chat with LLM application using the Falcon language model and Gradio Blocks framework was successfully developed and deployed, enabling interactive conversations with real-time response generation.
