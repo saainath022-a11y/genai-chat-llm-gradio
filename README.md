@@ -172,7 +172,7 @@ gr.close_all()
 
 ```
 ### OUTPUT:
-<img width="1788" height="880" alt="image" src="https://github.com/user-attachments/assets/a8667e7d-2477-4807-a517-7ee16ae55265" />
+<img width="1788" height="880" alt="image" src="https://github.com/user-attachments/assets/fe459db5-1008-4d9a-b8f1-f3f9c41d6981" />
 <img width="1478" height="729" alt="image" src="https://github.com/user-attachments/assets/489e6a50-e785-4634-b787-43753c583104" />
 
 ### RESULT:
